@@ -1,0 +1,9 @@
+# Library	Purpose
+# gradio	Creates our graphical user interface.
+# fastapi	Creates and hosts our web application.
+# uvicorn	Runs the FastAPI server.
+# requests	Sends prompts to Ollama and receives responses.
+gradio
+fastapi
+uvicorn
+requests
